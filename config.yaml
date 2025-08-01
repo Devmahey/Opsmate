@@ -1,0 +1,16 @@
+cookie:
+  expiry_days: 30
+  key: some_signature_key
+  name: some_cookie_name
+credentials:
+  usernames:
+    DevMahey:
+      email: dmahey@gmail.com
+      name: Dev Mahey
+      password: $2b$12$tH0lmhqjZ3UplFJjRXvPOuyzbaZGNtmESneUbfK9RQgqFBX4wnJuu
+      role: admin
+    Devesh5:
+      email: d@gmail.com
+      name: Dev
+      password: $2b$12$ufj2gID3eke2f6.vFc41aOJHIXmaVHHWhywdeY10dBnjvMaJA.vxa
+      role: viewer
